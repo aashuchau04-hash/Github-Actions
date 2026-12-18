@@ -1,2 +1,4 @@
-# Github-Actions
-This is Auto Github Repository
+# FitPulse
+
+FitPulse is a gym-membership portal
+by FitPulse Gym.
